@@ -57,6 +57,7 @@ graph TD
     PID -->|Chân ga u t| HYST
     HYST -->|Tọa độ x, y, θ| MAIN
     MAIN -->|Render 2D Top-down| ENV
+    ```
     ⚙️ Cấu trúc Mã nguồn (Project Structure)Plaintext📦 ugv-autonomous-simulation-2d
  ┣ 📜 main.py           # Khởi tạo Pygame, quản lý vòng lặp chính 60 FPS và hiển thị HUD
  ┣ 📜 vehicle.py        # Mô hình động học xe đạp (Bicycle Model) & logic Hysteresis
@@ -73,10 +74,4 @@ cd ugv-autonomous-simulation-2d
 # Cài đặt thư viện phụ thuộc
 pip install pygame
 (Lưu ý: Thay <TÊN-GITHUB-CỦA-BẠN> bằng username GitHub của bạn).3. Khởi chạy Mô phỏng (Run Simulation)Bashpython3 main.py
-🎮 Khách hàng & Phím tắt Tương tác (Controls & Shortcuts)Trong quá trình chạy mô phỏng, phần mềm hỗ trợ các phím tắt ngoại vi phục vụ công tác kiểm thử liên tục:R : Reset Sa hình — Hủy đối tượng cũ, dọn dẹp bộ nhớ và tái khởi tạo bản đồ cùng xe về tọa độ xuất phát $(x_0, y_0)$ lập tức mà không cần khởi động lại Terminal.P : Pause / Freeze Frame — Đóng băng tính toán vật lý của xe và cảm biến để quan sát hướng tia Lidar hoặc chụp ảnh minh họa báo cáo.ESC : Thoát chương trình một cách an toàn.📊 Tiêu chí Nghiệm thu (Performance Criteria)Hệ thống đạt chuẩn nghiệm thu kỹ thuật theo 3 chỉ số khắt khe:Duy trì hiệu năng: Tần số làm tươi đạt chuẩn 60.0 FPS ổn định trong suốt hành trình, không sụt giảm khung hình khi xử lý va chạm đa giác mật độ cao.Khắc phục Deadlock: Tự động nhận diện góc bế tắc, lùi ra an toàn trong thời gian $< 3.0\text{ s}$ và hướng về đích.Phanh khẩn cấp tại vạch đích: Khi chạm Waypoint cuối cùng (8/7), xe chuyển sang chế độ FINISHED, gán vận tốc $v=0.0$ triệt tiêu hoàn toàn quán tính, dừng chính xác tại tâm mục tiêu.👨‍💻 Tác giả & Thông tin Đồ án (Author)Sinh viên thực hiện: Nguyễn Hoàng NamGiảng viên hướng dẫn: PGS.TS Nguyễn Hữu PhátTrường: Trường Điện - Điện tử, Đại học Bách Khoa Hà Nội (HUST)Khóa/Ngành: Kỹ thuật Điều khiển và Tự động hóa — Đồ án chuyên ngành I (07/2026)Developed with ❤️ using Python, Pygame, and Antigravity IDE on Linux Ubuntu.
-### Bước tiếp theo để cập nhật lên GitHub:
-Sau khi dán xong nội dung trên vào file `README.md`, bạn chỉ cần mở Terminal trong Antigravity và gõ 3 lệnh quen thuộc để đẩy file này lên GitHub:
-
-```bash
-git add README.md
-git commit -m "docs: Thêm file README.md chuyên nghiệp kèm sơ đồ kiến trúc Mermaid
+🎮 Khách hàng & Phím tắt Tương tác (Controls & Shortcuts)Trong quá trình chạy mô phỏng, phần mềm hỗ trợ các phím tắt ngoại vi phục vụ công tác kiểm thử liên tục:R : Reset Sa hình — Hủy đối tượng cũ, dọn dẹp bộ nhớ và tái khởi tạo bản đồ cùng xe về tọa độ xuất phát $(x_0, y_0)$ lập tức mà không cần khởi động lại Terminal.P : Pause / Freeze Frame — Đóng băng tính toán vật lý của xe và cảm biến để quan sát hướng tia Lidar hoặc chụp ảnh minh họa báo cáo.ESC : Thoát chương trình một cách an toàn.📊 Tiêu chí Nghiệm thu (Performance Criteria)Hệ thống đạt chuẩn nghiệm thu kỹ thuật theo 3 chỉ số khắt khe:Duy trì hiệu năng: Tần số làm tươi đạt chuẩn 60.0 FPS ổn định trong suốt hành trình, không sụt giảm khung hình khi xử lý va chạm đa giác mật độ cao.Khắc phục Deadlock: Tự động nhận diện góc bế tắc, lùi ra an toàn trong thời gian $< 3.0\text{ s}$ và hướng về đích.Phanh khẩn cấp tại vạch đích: Khi chạm Waypoint cuối cùng (8/7), xe chuyển sang chế độ FINISHED, gán vận tốc $v=0.0$ triệt tiêu hoàn toàn quán tính, dừng chính xác tại tâm mục tiêu.👨‍💻 Tác giả & Thông tin Đồ án (Author)Sinh viên thực hiện: Nguyễn Hoàng NamGiảng viên hướng dẫn: PGS.TS Nguyễn Hữu PhátTrường: Trường Điện - Điện tử, Đại học Bách Khoa Hà Nội (HUST)Khóa/Ngành: Kỹ thuật Điện Tử Viễn Thông — Đồ án chuyên ngành I (07/2026)Developed with ❤️ using Python, Pygame, and Antigravity IDE on Linux Ubuntu.
