@@ -57,7 +57,7 @@ graph TD
     PID -->|Chân ga u t| HYST
     HYST -->|Tọa độ x, y, θ| MAIN
     MAIN -->|Render 2D Top-down| ENV
-    ```
+
     ⚙️ Cấu trúc Mã nguồn (Project Structure)Plaintext📦 ugv-autonomous-simulation-2d
  ┣ 📜 main.py           # Khởi tạo Pygame, quản lý vòng lặp chính 60 FPS và hiển thị HUD
  ┣ 📜 vehicle.py        # Mô hình động học xe đạp (Bicycle Model) & logic Hysteresis
